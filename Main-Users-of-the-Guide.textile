@@ -1,0 +1,1 @@
+The PFM User Guide is intended for end users who are running the application on their system. To use this guide, you must have a general understanding of software applications and an understanding of operating system environment under which you are running the application.
