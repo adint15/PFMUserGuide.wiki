@@ -1,0 +1,9 @@
+The PFM solution provides near real time tracking of Government, Multilateral Organization, and NGO budgets and expenditures across entities within these organizations and amongst external program delivery agents.
+
+The tool provides you with a simple, easy to use interface to track the flow of funds, including inter- and intra-organizational funds, in an automated workflow. Using the PFM solution, you can:
+
+•     Track the flow of funds between entities and the key performance indicators (KPIs) associated with these funds to gain insights into organization budgeting and performance.
+
+•     Track traditional work order/purchase order, invoices and related documents issuance for maintenance and other entity expenditures.
+
+•     Automatically consolidate and reconcile expenditures against budgets and accounts. Manage vendors and know the status of work, when work is on hold, and when payments are issued.
