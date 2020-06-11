@@ -8,3 +8,5 @@ These are the steps you need to take to access the PFM system:
 **Note**
 
 Password/username may be case sensitive. Please turn off caps lock when you enter your login credentials.
+
+![PFM SS](https://user-images.githubusercontent.com/66786237/84398028-69ce6200-abcd-11ea-8866-a5617a3714c3.png)
